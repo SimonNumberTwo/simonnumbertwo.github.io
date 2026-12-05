@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cucinella – Das Kochbuch eurer Familie</title>
+<meta name="description" content="Das Kochbuch eurer Familie: Rezepte eintippen, erzählen oder abfotografieren, Schritt für Schritt kochen und zusammen planen – über iCloud, ohne Konto und ohne Tracking.">
+<link rel="canonical" href="https://simonnumbertwo.github.io/cucinella/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cucinella">
+<meta property="og:url" content="https://simonnumbertwo.github.io/cucinella/">
+<meta property="og:title" content="Cucinella – Das Kochbuch eurer Familie">
+<meta property="og:description" content="Rezepte eintippen, erzählen oder abfotografieren, Schritt für Schritt kochen und zusammen planen – über iCloud, ohne Konto und ohne Tracking.">
+<meta property="og:image" content="https://simonnumbertwo.github.io/cucinella/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cucinella: Das Kochbuch eurer Familie – die Rezepte auf dem iPhone">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FAF6EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171310" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{color-scheme:light dark;--bg:#FAF6EF;--bg2:#EFE8DC;--card:#FFFFFF;--text:#1F1A17;--sub:#5C534B;--acc:#A3341F;--fill:#A3341F;--glow:rgba(201,83,59,.20);--line:rgba(31,26,23,.12);--bar:rgba(250,246,239,.82);--bezel:#1F1A17}
+@media (prefers-color-scheme:dark){:root{--bg:#171310;--bg2:#2F2823;--card:#241E1A;--text:#F5EFE6;--sub:#B5AA9E;--acc:#F0876D;--fill:#C24A34;--glow:rgba(194,74,52,.26);--line:rgba(245,239,230,.14);--bar:rgba(23,19,16,.78);--bezel:#3A322C}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",sans-serif;-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--acc)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",sans-serif;letter-spacing:-.02em;margin:0}
+p{margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding-left:20px;padding-right:20px}
+[hidden]{display:none!important}
+
+.bar{position:sticky;top:0;z-index:10;background:var(--bar);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
+.bar-in{display:flex;align-items:center;justify-content:space-between;height:56px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;color:var(--text);text-decoration:none}
+.brand img{width:30px;height:30px;border-radius:7px}
+.langs{display:flex;gap:2px;font-size:14px}
+.langs a{text-decoration:none;padding:5px 9px;border-radius:8px;color:var(--sub);font-weight:500}
+.langs a[aria-current=page]{background:var(--bg2);color:var(--text);font-weight:600}
+
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding-top:72px;padding-bottom:56px}
+.pill{display:inline-block;font-size:14px;font-weight:600;color:var(--acc);background:var(--glow);border-radius:999px;padding:6px 14px;margin-bottom:20px}
+h1{font-size:clamp(40px,6vw,64px);line-height:1.04;font-weight:800;margin-bottom:20px}
+.lead{font-size:clamp(18px,2vw,21px);color:var(--sub);max-width:34em}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-block;background:var(--fill);color:#fff;text-decoration:none;font-weight:600;font-size:17px;padding:13px 24px;border-radius:999px}
+.btn.ghost{background:var(--bg2);color:var(--text)}
+
+.stage{position:relative;height:620px}
+.stage::before{content:"";position:absolute;inset:8% 0 0 8%;background:radial-gradient(closest-side,var(--glow),transparent);z-index:0}
+.phone{--w:280px;position:relative;width:var(--w);padding:calc(var(--w)*.032);border-radius:calc(var(--w)*.165);background:var(--bezel);box-shadow:0 30px 60px -20px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.06) inset}
+.phone img{width:100%;border-radius:calc(var(--w)*.135)}
+.phone::after{content:"";position:absolute;left:50%;top:calc(var(--w)*.058);width:calc(var(--w)*.292);height:calc(var(--w)*.086);border-radius:calc(var(--w)*.043);background:#000;transform:translateX(-50%)}
+.stage .phone{position:absolute;z-index:1}
+.stage .front{--w:210px;left:190px;top:150px;z-index:2}
+.stage .window{position:absolute;z-index:0;width:520px;right:-40px;top:0}
+/* In the stage the case's padding is set in px: a percentage would be of the stage's width. */
+.stage .wear{position:absolute;z-index:3;width:120px;padding:8px;border-radius:34px/36px;right:-20px;top:420px}
+.stage .pad{position:absolute;z-index:1;width:360px;left:-24px;top:250px}
+
+.privacy-line{text-align:center;font-size:17px;color:var(--sub);max-width:40em!important;margin-bottom:20px}
+.trust{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding-top:0;padding-bottom:0;margin-top:0;margin-bottom:104px}
+.trust li{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;font-weight:600;font-size:16px}
+.trust svg{flex:none;width:24px;height:24px;color:var(--acc)}
+
+.section-title{font-size:clamp(30px,4vw,44px);line-height:1.1;font-weight:800;text-align:center;margin-bottom:48px}
+.feats{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:1000px;margin:0 auto 112px}
+.feat{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:24px 28px 24px 24px}
+.feat .phone{--w:150px}
+.feat h3{font-size:22px;line-height:1.2;font-weight:700;margin-bottom:8px;letter-spacing:-.01em}
+.feat p{color:var(--sub);font-size:16px}
+
+.fold{padding:1.3%;border-radius:clamp(20px,6.4%,32px);background:var(--bezel);box-shadow:0 30px 60px -20px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.06) inset}
+.fold img{width:100%;border-radius:22px}
+/* An iPad turned: an even, thin bezel around the screen. */
+.tablet{padding:1.6%;border-radius:clamp(14px,4%,30px);background:var(--bezel);box-shadow:0 30px 60px -20px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.06) inset}
+.tablet img{width:100%;border-radius:clamp(8px,2.6%,20px)}
+/* A watch case around the screen, with the Digital Crown on the right. */
+.wrist{position:relative;padding:7%;border-radius:30%/25%;background:var(--bezel);box-shadow:0 30px 60px -20px rgba(0,0,0,.35),0 0 0 1px rgba(255,255,255,.06) inset}
+.wrist img{width:100%;border-radius:22%/18%}
+.wrist::after{content:"";position:absolute;right:-4%;top:24%;width:5%;height:14%;border-radius:3px;background:var(--bezel)}
+/* The window's own corners, which the picture shows square. */
+.window{width:100%;border-radius:2.2%/3%;box-shadow:0 30px 60px -20px rgba(0,0,0,.35),0 0 0 1px var(--line)}
+
+.devices{text-align:center;margin-bottom:96px}
+.devices .section-title{margin-bottom:14px}
+.devices .sub{font-size:19px;color:var(--sub);max-width:34em;margin:0 auto 28px}
+.tabs{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:4px;padding:4px;border-radius:999px;background:var(--bg2);margin-bottom:40px}
+.tabs button{border:0;background:transparent;font:inherit;font-size:15px;font-weight:600;color:var(--sub);padding:9px 16px;border-radius:999px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--card);color:var(--text);box-shadow:0 1px 4px rgba(0,0,0,.14)}
+.tabs button{display:inline-flex;align-items:center;gap:7px}
+.tabs svg{flex:none;width:18px;height:18px}
+.panel{display:flex;flex-direction:column;align-items:center;gap:24px;margin-bottom:48px}
+/* Each device's moment of the day, and what only it does. */
+.role h3{font-size:clamp(26px,3.4vw,34px);line-height:1.15;font-weight:800}
+.role p{font-size:19px;color:var(--sub);margin-top:6px}
+.points{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 10px;max-width:46em;padding:0;margin:18px auto 0}
+.points li{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 15px;font-size:15px;font-weight:600;text-align:left;text-wrap:balance}
+.points li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--fill)}
+/* The Mac's quick entry: the menu bar's panel over the main window, where the menu bar would open it. */
+.combo{position:relative}
+.combo .window{width:100%!important}
+.combo .over{position:absolute;right:3%;top:3%;width:29%;filter:drop-shadow(0 14px 28px rgba(0,0,0,.32))}
+.slider{width:100%}
+/* A device's screens as a filmstrip: the current one in the middle, its neighbours beside it, smaller and dimmed.
+   Swiped on touch, a neighbour clicked to bring it to the middle, or the arrow keys; the dots show where you are. */
+.slides{--w:min(var(--sw),78vw);--gap:clamp(16px,4vw,48px);position:relative;display:flex;align-items:flex-end;gap:var(--gap);overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;outline-offset:6px;border-radius:12px;padding:12px 0 24px}
+/* Room before the first and after the last slide, so each can reach the middle. Spacers rather than padding:
+   Safari leaves a scroll container's end padding out of what it can scroll. */
+.slides::before,.slides::after{content:"";flex:0 0 calc(50% - var(--w)/2 - var(--gap))}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 var(--w);min-width:0;scroll-snap-align:center;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:18px;margin:0;transition:opacity .35s,transform .35s;opacity:.4;transform:scale(.9);cursor:pointer}
+.slide.current{opacity:1;transform:none;cursor:auto}
+@media (prefers-reduced-motion:reduce){.slides{scroll-behavior:auto}.slide{transition:none}}
+.slide .window,.slide .combo{width:100%}
+.slide .tablet{width:100%;padding:10px;border-radius:30px}
+.slide .tablet img{border-radius:20px}
+.slide .fold{width:100%;padding:8px;border-radius:28px}
+.slide .fold img{border-radius:20px}
+.slide .phone{--w:212px;max-width:100%}
+.slide .wrist{width:100%;padding:14px;border-radius:54px/58px}
+.slide .wrist img{border-radius:40px/44px}
+.slide figcaption{font-weight:600;font-size:17px;color:var(--text)}
+.slider-nav{display:flex;align-items:center;justify-content:center;gap:16px}
+.dots{display:flex;gap:8px}
+.dots button{width:8px;height:8px;border-radius:4px;border:0;padding:0;background:var(--line);cursor:pointer;transition:width .2s}
+.dots button[aria-current=true]{width:22px;background:var(--fill)}
+/* With the script, one device at a time; without it, all of them. */
+.has-tabs .panel:not(.on){display:none}
+/* "A day with Tilla": the day's scenes (the same drawings as day/) and a way there; the whole card is the link. */
+.teaser{margin-bottom:96px}
+.day-card{display:block;text-decoration:none;color:var(--text);background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:32px;padding:48px 40px 40px;text-align:center;transition:transform .25s,box-shadow .25s}
+.day-card:hover{transform:translateY(-3px);box-shadow:0 24px 48px -24px rgba(0,0,0,.25)}
+.day-text h2{font-size:clamp(30px,4vw,44px);line-height:1.1;font-weight:800;margin-bottom:12px}
+.day-text p{font-size:19px;color:var(--sub);max-width:32em;margin:0 auto 24px}
+.tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:36px}
+.tile{margin:0}
+.tile svg{display:block;width:100%;aspect-ratio:4/3;border-radius:18px;background:var(--i-sky)}
+.tile figcaption{margin-top:10px;font-size:14px;font-weight:600;color:var(--sub)}
+.tile time{color:var(--acc);font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){.day-card{transition:none}.day-card:hover{transform:none}}
+
+.extras{margin-bottom:96px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.chips span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px;font-weight:600}
+.chips .label{background:none;border-color:transparent;color:var(--sub);padding-left:0;padding-right:4px}
+
+.faq{max-width:760px;margin:0 auto 96px}
+.faq .section-title{margin-bottom:28px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 4px;font-size:18px;font-weight:600}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:24px;font-weight:400;color:var(--acc);transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 4px 20px;color:var(--sub);font-size:17px;max-width:40em}
+.band{margin-bottom:56px}
+.band-card{text-align:center;background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:32px;padding:56px 24px}
+.band-card>img{width:104px;height:104px;border-radius:24px;margin:0 auto 24px;box-shadow:0 12px 32px var(--glow)}
+.band-card h2{font-size:clamp(28px,4vw,40px);font-weight:800;margin-bottom:10px}
+.band-card p{color:var(--sub)}
+.store{display:inline-block;line-height:0;border-radius:10px}
+.store img{height:52px;width:auto}
+.band-card .get{margin-top:24px}
+.band-card .beta-line{margin-top:28px;font-size:16px}
+.band-card .q{margin-top:12px;color:var(--text);font-weight:500}
+
+footer{padding-top:8px;padding-bottom:48px;text-align:center;font-size:15px;color:var(--sub)}
+footer a{text-decoration:none}
+
+@media (max-width:880px){
+  .hero{grid-template-columns:1fr;gap:40px;padding-top:44px;text-align:center}
+  .lead{margin:0 auto}
+  .actions{justify-content:center}
+  .stage{height:530px;max-width:440px;width:100%;margin:0 auto}
+  .stage .front{--w:175px;left:170px;top:120px}
+  
+  .stage .window{width:380px;right:0;top:0}
+  .stage .wear{width:96px;padding:7px;border-radius:28px/30px;right:-8px;top:380px}
+  .stage .pad{width:280px;left:0;top:210px}
+  .trust{grid-template-columns:repeat(2,1fr);margin-bottom:80px}
+  .feats{grid-template-columns:1fr;margin-bottom:88px}
+  /* Narrow, each device is only as high as its pictures: the iPhone's height left a gap above the wide ones. */
+  .slide{min-height:0}
+  /* Edge to edge, the pictures a little narrower: the next one shows clearly, inviting a swipe. */
+  .slider{width:calc(100% + 40px);margin:0 -20px}
+  .slides{--w:min(var(--sw),70vw);--gap:14px}
+  .devices,.extras,.faq,.teaser{margin-bottom:72px}
+  .day-card{padding:36px 0 28px}
+  .day-text{padding:0 20px}
+  /* Narrow, the scenes are a row to swipe. */
+  .tiles{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 20px;scroll-padding:0 20px}
+  .tiles::-webkit-scrollbar{display:none}
+  .tiles::after{content:"";flex:0 0 6px}
+  .tile{flex:0 0 44%;scroll-snap-align:start}
+  .faq summary{font-size:17px}
+}
+@media (max-width:420px){
+  .stage{height:430px}
+  .stage .front{--w:142px;left:130px;top:96px}
+  
+  .stage .window{width:290px;right:0;top:0}
+  .stage .wear{width:76px;padding:5px;border-radius:22px/24px;right:0;top:320px}
+  .stage .pad{width:210px;left:0;top:170px}
+  .trust li{font-size:15px;padding:12px}
+  .feat{gap:16px;padding:18px 18px 18px 16px;border-radius:24px}
+  .feat .phone{--w:108px}
+  .feat h3{font-size:19px}
+  .feat p{font-size:15px}
+  .tabs button{font-size:14px;padding:8px 12px}
+  .slide .tablet{padding:7px;border-radius:22px}
+  .slide .tablet img{border-radius:15px}
+  .slide .fold{padding:6px;border-radius:22px}
+  .slide .fold img{border-radius:16px}
+}
+.stage .back{--w:240px;left:30px;top:10px}
+.stage .front{--w:240px;left:230px;top:100px}
+.pill.soon{background:var(--bg2);color:var(--text)}
+.band-card .soon{font-weight:600;color:var(--acc);margin-top:8px}
+@media (max-width:880px){.stage .back{--w:200px;left:20px;top:0}.stage .front{--w:200px;left:200px;top:90px}}
+@media (max-width:420px){.stage .back{--w:150px;left:8px;top:0}.stage .front{--w:150px;left:150px;top:70px}}
+</style>
+</head>
+<body>
+<header class="bar"><div class="wrap bar-in">
+<a class="brand" href="#top"><img src="icon.png" width="256" height="256" alt="">Cucinella</a>
+</div></header>
+<main id="top">
+<article lang="de">
+<section class="hero wrap">
+<div class="hero-text">
+<span class="pill soon">Bald im App Store · für das iPhone</span>
+<h1>Das Kochbuch eurer Familie</h1>
+<p class="lead">Sammelt eure Rezepte an einem Ort – eingetippt, erzählt oder abfotografiert. Kocht Schritt für Schritt, plant zusammen, was wann auf den Tisch kommt, und teilt alles mit der Familie über iCloud.</p>
+<div class="actions"><a class="btn" href="#features">Funktionen ansehen</a></div>
+</div>
+<div class="stage"><div class="phone back"><img src="screens/de/02.jpg" width="1206" height="2622" loading="lazy" decoding="async" alt="Ein Rezept: Zutaten, Portionen und Zeit"></div><div class="phone front"><img src="screens/de/01.jpg" width="1206" height="2622" loading="lazy" decoding="async" alt="Die Rezepte nach Kategorien, mit Vorschlägen zur Tageszeit"></div></div>
+</section>
+<p class="privacy-line wrap">Eure Rezepte liegen nur auf euren Geräten und in eurem iCloud.</p>
+<ul class="trust wrap"><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm0 9h14a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2Z"/><path d="M3 3l18 18"/></svg><span>Kein Server</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/><path d="M3 3l18 18"/></svg><span>Kein Tracking</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 3l18 18"/></svg><span>Keine Werbung</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M14 9l2 2"/></svg><span>Kein neues Konto</span></li></ul>
+<section class="features wrap" id="features">
+<h2 class="section-title">So funktioniert Cucinella</h2>
+<div class="feats">
+<div class="feat"><div class="phone"><img src="screens/de/05.jpg" width="1206" height="2622" loading="lazy" decoding="async" alt="Neues Rezept: erzählen, Fotos oder abfotografieren"></div><div class="feat-text"><h3>Erzählen oder abfotografieren</h3><p>Sag einfach, wie es geht – Cucinella schreibt mit und macht ein Rezept daraus. Oder fotografiere eine Kochbuchseite, einen Rezeptzettel oder einen Screenshot ab: Zutaten und Schritte werden herausgelesen, du prüfst sie in drei Schritten.</p></div></div>
+<div class="feat"><div class="phone"><img src="screens/de/01.jpg" width="1206" height="2622" loading="lazy" decoding="async" alt="Die Rezepte nach Kategorien, mit Vorschlägen zur Tageszeit"></div><div class="feat-text"><h3>Alles an einem Ort</h3><p>Frühstück, Vesper &amp; Snacks, Mittagessen, Abendbrot und Backen: eure Rezepte nach Kategorien, mit Vorschlägen passend zur Tageszeit und einer Suche nach Namen und Zutaten.</p></div></div>
+<div class="feat"><div class="phone"><img src="screens/de/03.jpg" width="1206" height="2622" loading="lazy" decoding="async" alt="Der Kochmodus: ein Schritt auf einer Karteikarte"></div><div class="feat-text"><h3>Kochen Schritt für Schritt</h3><p>Der Kochmodus zeigt einen Schritt nach dem anderen auf Karteikarten – mit den Mengen für eure Portionen und Timern, die klingeln, wenn es so weit ist. Der Bildschirm bleibt dabei an.</p></div></div>
+<div class="feat"><div class="phone"><img src="screens/de/04.jpg" width="1206" height="2622" loading="lazy" decoding="async" alt="Der Plan: heute, morgen und die nächsten Tage"></div><div class="feat-text"><h3>Zusammen planen</h3><p>Ein Tipp aufs Rezept, und es steht im Plan – am nächsten Tag, an dem für seine Kategorie noch nichts geplant ist. Verschieben, entfernen und, wer möchte, gemeinsam planen.</p></div></div>
+</div>
+</section>
+<section class="extras wrap"><p class="chips"><span class="label">Außerdem</span><span>Mit der Familie teilen über iCloud</span><span>Portionen umrechnen</span><span>Bilder mit Apple Intelligence</span><span>Hell- und Dunkelmodus</span></p></section>
+<section class="faq wrap"><h2 class="section-title">Häufige Fragen</h2><details><summary>Wann gibt es Cucinella?</summary><p>Cucinella ist in Arbeit und kommt bald in den App Store – zuerst auf Deutsch und für das iPhone.</p></details><details><summary>Brauchen alle in der Familie ein iPhone?</summary><p>Jede Person braucht ein iPhone mit iOS 18 oder neuer und iCloud. Eingeladen wird per Nachricht – ein neues Konto braucht niemand, Cucinella nutzt eure Apple-ID.</p></details><details><summary>Wo liegen unsere Rezepte?</summary><p>Nur auf euren Geräten und in eurem iCloud. Es gibt keinen Cucinella-Server, auch der Entwickler sieht nichts davon. Geteilt wird nur mit den Personen, die ihr einladet.</p></details><details><summary>Was macht Apple Intelligence in Cucinella?</summary><p>Auf iPhones mit Apple Intelligence ordnet Cucinella erzählte Rezepte in Zutaten und Schritte und malt Bilder für Rezepte ohne Foto – alles direkt auf dem iPhone. Ohne Apple Intelligence funktioniert alles andere genauso, und die Bilder kommen vom iPhone in der Familie, das sie malen kann.</p></details></section>
+<section class="band wrap"><div class="band-card">
+<img src="icon.png" width="256" height="256" alt="App-Symbol von Cucinella">
+<h2>Bald im App Store</h2><p>Cucinella braucht iOS 18 oder neuer und ein iCloud-Konto. Erzählen braucht iOS 26; Rezepte ordnen und Bilder malen braucht Apple Intelligence.</p>
+<p class="q">Fragen oder Feedback? <a href="support/">Zum Support</a></p>
+</div></section>
+<footer class="wrap"><a href="support/">Support</a> · <a href="privacy/">Datenschutz</a> · © 2026 <a href="../">Simon Blum</a></footer>
+</article>
+</main>
+</body>
+</html>
